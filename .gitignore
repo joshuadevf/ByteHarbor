@@ -1,0 +1,12 @@
+# Local scratch files
+*.log
+# Build artifacts
+build/
+dist/
+# Python caches
+__pycache__/
+*.pyc
+# Environment helpers
+.env
+# Metadata
+AGENTS.md
